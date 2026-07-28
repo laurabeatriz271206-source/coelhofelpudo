@@ -1,0 +1,1656 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toque Felpudo - Esfoliante Natural Cutecore</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Comfortaa', cursive;
+        }
+
+        body {
+            background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 50%, #f48fb1 100%);
+            background-attachment: fixed;
+            color: #4a3036;
+            min-height: 100vh;
+        }
+
+        h1, h2, h3, h4, .btn-cutecore, .btn-mini, .aura-badge, .menu-item, .tagline, .quiz-opt, .faq-question, .game-score, .audio-btn, .selo-title, .review-author {
+            font-family: 'Fredoka', cursive;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 260px 1fr 250px;
+            max-width: 1350px;
+            margin: 0 auto;
+            padding: 25px 20px;
+            gap: 22px;
+        }
+
+        /* SIDEBAR ESQUERDA */
+        .sidebar {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-radius: 28px;
+            padding: 22px 18px;
+            box-shadow: 0 10px 25px rgba(248, 187, 208, 0.4);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 3px solid #f8bbd0;
+        }
+
+        .logo-section {
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .logo-img {
+            width: 100%;
+            max-width: 160px;
+            height: auto;
+            border-radius: 22px;
+            border: 3px solid #f48fb1;
+            box-shadow: 0 6px 15px rgba(244, 143, 177, 0.3);
+        }
+
+        .aura-badge {
+            background: linear-gradient(135deg, #f48fb1, #f06292);
+            color: #ffffff;
+            font-size: 0.95rem;
+            font-weight: 700;
+            padding: 10px 18px;
+            border-radius: 20px;
+            border: none;
+            cursor: default;
+            width: 100%;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 15px rgba(240, 98, 146, 0.3);
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+
+        .menu {
+            width: 100%;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            border-radius: 18px;
+            cursor: pointer;
+            color: #70424e;
+            font-size: 1.05rem;
+            font-weight: 600;
+            transition: all 0.25s ease;
+        }
+
+        .menu-item:hover, .menu-item.active {
+            background: #f8bbd0;
+            color: #880e4f;
+            transform: translateX(4px);
+            box-shadow: 0 4px 12px rgba(248, 187, 208, 0.5);
+        }
+
+        .sidebar-footer {
+            margin-top: auto;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #8c5b68;
+            padding-top: 20px;
+            line-height: 1.4;
+        }
+
+        /* CONTEÚDO CENTRAL */
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .search-bar {
+            background: #ffffff;
+            border: 3px solid #f8bbd0;
+            border-radius: 25px;
+            padding: 12px 20px;
+            width: 340px;
+            display: flex;
+            gap: 10px;
+            color: #b37b88;
+            font-size: 0.9rem;
+            font-weight: 700;
+            box-shadow: 0 4px 12px rgba(248, 187, 208, 0.3);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .icon-btn {
+            background: #ffffff;
+            border: 2px solid #f8bbd0;
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            box-shadow: 0 3px 8px rgba(248, 187, 208, 0.3);
+        }
+
+        .team-badge {
+            text-align: right;
+            font-size: 0.9rem;
+            color: #4a3036;
+        }
+
+        .team-badge small {
+            display: block;
+            color: #ec407a;
+            font-weight: 700;
+        }
+
+        /* HERO BANNER */
+        .hero-banner {
+            background: linear-gradient(135deg, #f8bbd0 0%, #f48fb1 100%);
+            border-radius: 30px;
+            padding: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 3px solid #ffffff;
+            box-shadow: 0 12px 30px rgba(244, 143, 177, 0.35);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tagline {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #c2185b;
+            background: #ffffff;
+            padding: 4px 14px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(194, 24, 91, 0.15);
+        }
+
+        .hero-banner h1 {
+            font-size: 2.2rem;
+            color: #3e111d;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .hero-banner p {
+            font-size: 0.95rem;
+            color: #5c2031;
+            margin-bottom: 22px;
+            font-weight: 700;
+            line-height: 1.5;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .hero-card-img {
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 12px;
+            width: 190px;
+            box-shadow: 0 10px 25px rgba(244, 143, 177, 0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 3px solid #f8bbd0;
+            transform: rotate(3deg);
+            transition: transform 0.3s ease;
+        }
+
+        .hero-card-img:hover {
+            transform: rotate(0deg) scale(1.03);
+        }
+
+        .hero-logo-img {
+            width: 165px;
+            height: auto;
+            border-radius: 20px;
+        }
+
+        /* SEÇÃO DE SELOS / CERTIFICAÇÕES 🏅✨ */
+        .selos-section {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .selo-card {
+            background: #ffffff;
+            border: 2px solid #f8bbd0;
+            border-radius: 22px;
+            padding: 16px 12px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(248, 187, 208, 0.25);
+            transition: transform 0.25s ease;
+        }
+
+        .selo-card:hover {
+            transform: translateY(-4px);
+            border-color: #f48fb1;
+        }
+
+        .selo-icon {
+            font-size: 2rem;
+            margin-bottom: 6px;
+        }
+
+        .selo-title {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #ad1457;
+            margin-bottom: 2px;
+        }
+
+        .selo-desc {
+            font-size: 0.78rem;
+            color: #70424e;
+            font-weight: 600;
+        }
+
+        /* SEÇÃO DE COMENTÁRIOS / AVALIAÇÕES 💬💖 */
+        .reviews-section {
+            background: #ffffff;
+            border-radius: 30px;
+            padding: 28px;
+            box-shadow: 0 10px 25px rgba(248, 187, 208, 0.25);
+            border: 3px solid #f8bbd0;
+        }
+
+        .reviews-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .reviews-header h2 {
+            font-size: 1.5rem;
+            color: #381a21;
+        }
+
+        .reviews-header p {
+            font-size: 0.88rem;
+            color: #70424e;
+            font-weight: 600;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .review-card {
+            background: #fdf2f5;
+            border: 2px solid #f8bbd0;
+            border-radius: 22px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-4px);
+            border-color: #f48fb1;
+        }
+
+        .review-stars {
+            color: #ffb300;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .review-text {
+            font-size: 0.88rem;
+            color: #5a3841;
+            line-height: 1.5;
+            font-weight: 600;
+            margin-bottom: 14px;
+            font-style: italic;
+        }
+
+        .review-user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .review-avatar {
+            width: 38px;
+            height: 38px;
+            background: #f8bbd0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            border: 2px solid #ffffff;
+        }
+
+        .review-author {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #ad1457;
+        }
+
+        .review-tag {
+            font-size: 0.75rem;
+            color: #8c5b68;
+            font-weight: 600;
+        }
+
+        /* JOGO: CATCHER CUTECORE 🎮 */
+        .game-section {
+            background: linear-gradient(135deg, #ffffff 0%, #fff0f5 100%);
+            border-radius: 30px;
+            padding: 24px;
+            box-shadow: 0 10px 25px rgba(248, 187, 208, 0.3);
+            border: 3px solid #f48fb1;
+            text-align: center;
+        }
+
+        .game-header h2 {
+            font-size: 1.5rem;
+            color: #381a21;
+            margin-bottom: 4px;
+        }
+
+        .game-header p {
+            font-size: 0.88rem;
+            color: #70424e;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .game-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            height: 320px;
+            margin: 0 auto;
+            background: #fff8fa;
+            border: 3px dashed #f8bbd0;
+            border-radius: 22px;
+            overflow: hidden;
+            cursor: none;
+        }
+
+        #gameCanvas {
+            width: 100%;
+            height: 100%;
+        }
+
+        .game-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.92);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .game-score {
+            display: flex;
+            justify-content: space-around;
+            max-width: 600px;
+            margin: 12px auto 0 auto;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #ad1457;
+            background: #fce4ec;
+            padding: 10px 18px;
+            border-radius: 18px;
+            border: 2px solid #f8bbd0;
+        }
+
+        /* CARDS */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .card-destaque {
+            background: #ffffff;
+            border-radius: 26px;
+            padding: 22px 18px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(248, 187, 208, 0.25);
+            border: 3px solid #f8bbd0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .card-destaque:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(244, 143, 177, 0.4);
+            border-color: #f48fb1;
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.08));
+        }
+
+        .card-destaque h3 {
+            font-size: 1.25rem;
+            color: #381a21;
+            margin-bottom: 8px;
+        }
+
+        .card-destaque p {
+            font-size: 0.88rem;
+            color: #69434d;
+            line-height: 1.45;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        /* BOTÕES */
+        .btn-cutecore {
+            background: linear-gradient(135deg, #f06292 0%, #ec407a 100%);
+            color: #ffffff;
+            border: none;
+            padding: 12px 26px;
+            border-radius: 22px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: inline-block;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(240, 98, 146, 0.35);
+        }
+
+        .btn-cutecore:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 10px 24px rgba(240, 98, 146, 0.5);
+            background: linear-gradient(135deg, #e91e63 0%, #f06292 100%);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.85);
+            color: #ad1457;
+            padding: 10px 18px;
+            border: 2px solid #ffffff;
+            border-radius: 18px;
+            font-family: 'Fredoka', cursive;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: #ffffff;
+            color: #880e4f;
+        }
+
+        .btn-mini {
+            background: #fce4ec;
+            color: #d81b60;
+            border: 2px solid #f8bbd0;
+            padding: 10px 14px;
+            border-radius: 16px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s ease;
+        }
+
+        .btn-mini:hover {
+            background: #f48fb1;
+            color: #ffffff;
+            border-color: #f48fb1;
+        }
+
+        /* FOLHETO INFORMATIVO */
+        .folheto-section {
+            background: #ffffff;
+            border-radius: 30px;
+            padding: 28px;
+            box-shadow: 0 10px 25px rgba(248, 187, 208, 0.25);
+            border: 3px solid #f8bbd0;
+        }
+
+        .folheto-title h2 {
+            font-size: 1.45rem;
+            color: #381a21;
+            margin-bottom: 6px;
+        }
+
+        .folheto-tag {
+            background-color: #fce4ec;
+            color: #c2185b;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 5px 14px;
+            border-radius: 14px;
+            border: 1px solid #f8bbd0;
+            display: inline-block;
+        }
+
+        .guia-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 18px;
+        }
+
+        .guia-card {
+            background: #fdf2f5;
+            border: 2px solid #f8bbd0;
+            border-radius: 22px;
+            padding: 20px;
+            transition: all 0.25s ease;
+        }
+
+        .guia-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(248, 187, 208, 0.3);
+            border-color: #f48fb1;
+        }
+
+        .guia-card h3 {
+            font-size: 1.15rem;
+            color: #381a21;
+            margin-bottom: 12px;
+        }
+
+        .guia-card ul, .guia-card ol {
+            padding-left: 20px;
+            font-size: 0.88rem;
+            color: #5a3841;
+            line-height: 1.6;
+            font-weight: 600;
+        }
+
+        .guia-card li {
+            margin-bottom: 6px;
+        }
+
+        /* QUIZ DE PELE CUTECORE */
+        .quiz-section {
+            background: linear-gradient(135deg, #ffffff 0%, #fff0f4 100%);
+            border-radius: 30px;
+            padding: 28px;
+            box-shadow: 0 10px 25px rgba(248, 187, 208, 0.3);
+            border: 3px solid #f48fb1;
+        }
+
+        .quiz-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .quiz-header h2 {
+            font-size: 1.5rem;
+            color: #381a21;
+        }
+
+        .quiz-header p {
+            font-size: 0.9rem;
+            color: #70424e;
+            font-weight: 600;
+        }
+
+        .quiz-progress {
+            background: #fce4ec;
+            border-radius: 10px;
+            height: 8px;
+            width: 100%;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+
+        .quiz-progress-bar {
+            background: linear-gradient(90deg, #f48fb1, #ec407a);
+            height: 100%;
+            width: 16.6%;
+            transition: width 0.3s ease;
+        }
+
+        .quiz-step {
+            display: none;
+        }
+
+        .quiz-step.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .quiz-question {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #523038;
+            margin-bottom: 14px;
+            text-align: center;
+        }
+
+        .quiz-options {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .quiz-opt {
+            background: #ffffff;
+            border: 2px solid #f8bbd0;
+            border-radius: 18px;
+            padding: 16px 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #4a3036;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 10px rgba(248, 187, 208, 0.2);
+        }
+
+        .quiz-opt:hover {
+            background: #fce4ec;
+            border-color: #f06292;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(240, 98, 146, 0.3);
+        }
+
+        .quiz-result {
+            display: none;
+            text-align: center;
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 22px;
+            border: 2px dashed #f48fb1;
+        }
+
+        .quiz-result h3 {
+            color: #c2185b;
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+
+        .quiz-result p {
+            font-size: 0.92rem;
+            color: #5a3841;
+            font-weight: 600;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+
+        /* FAQ ACCORDION */
+        .faq-section {
+            background: #ffffff;
+            border-radius: 30px;
+            padding: 28px;
+            box-shadow: 0 10px 25px rgba(248, 187, 208, 0.25);
+            border: 3px solid #f8bbd0;
+        }
+
+        .faq-title h2 {
+            font-size: 1.45rem;
+            color: #381a21;
+            margin-bottom: 4px;
+        }
+
+        .faq-title p {
+            font-size: 0.88rem;
+            color: #70424e;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .faq-item {
+            border: 2px solid #f8bbd0;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            background: #fdf2f5;
+            transition: all 0.25s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #f48fb1;
+        }
+
+        .faq-question {
+            padding: 16px 20px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #381a21;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            background: #ffffff;
+        }
+
+        .faq-icon {
+            font-size: 1.2rem;
+            color: #ec407a;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 20px;
+            font-size: 0.88rem;
+            color: #5a3841;
+            line-height: 1.6;
+            font-weight: 600;
+            transition: max-height 0.35s cubic-bezier(0, 1, 0, 1), padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 14px 20px 18px 20px;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* FORMULÁRIO */
+        .form-section {
+            background: #ffffff;
+            border-radius: 30px;
+            padding: 28px;
+            box-shadow: 0 10px 25px rgba(248, 187, 208, 0.25);
+            border: 3px solid #f8bbd0;
+        }
+
+        .form-section h2 {
+            font-size: 1.45rem;
+            color: #381a21;
+        }
+
+        .form-section p {
+            font-size: 0.9rem;
+            color: #69434d;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #381a21;
+            margin-bottom: 6px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #f8bbd0;
+            border-radius: 16px;
+            outline: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #381a21;
+            background-color: #fdf2f5;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            border-color: #f06292;
+            background-color: #ffffff;
+        }
+
+        .btn-full {
+            width: 100%;
+            display: block;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        /* SIDEBAR DIREITA */
+        .right-sidebar {
+            background: transparent;
+            box-shadow: none;
+            padding: 0;
+            border: none;
+        }
+
+        .audio-player-box, .palette-box, .ativos-box, .recado-box {
+            background: #ffffff;
+            border-radius: 26px;
+            padding: 20px;
+            width: 100%;
+            margin-bottom: 22px;
+            box-shadow: 0 8px 20px rgba(248, 187, 208, 0.25);
+            border: 3px solid #f8bbd0;
+        }
+
+        .audio-player-box {
+            background: linear-gradient(135deg, #ffffff 0%, #fff0f5 100%);
+            border-color: #f48fb1;
+            text-align: center;
+        }
+
+        .audio-player-box h4 {
+            font-size: 0.95rem;
+            color: #ad1457;
+            margin-bottom: 4px;
+        }
+
+        .audio-player-box p {
+            font-size: 0.8rem;
+            color: #69434d;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .audio-controls {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        .audio-btn {
+            background: #fce4ec;
+            border: 2px solid #f8bbd0;
+            border-radius: 14px;
+            padding: 8px 12px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #ad1457;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            flex: 1;
+        }
+
+        .audio-btn:hover, .audio-btn.active {
+            background: #f48fb1;
+            color: #ffffff;
+            border-color: #f48fb1;
+            transform: translateY(-2px);
+        }
+
+        .audio-status {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #ec407a;
+            margin-top: 6px;
+        }
+
+        .palette-box h4, .ativos-box h4, .recado-box h4 {
+            font-size: 0.95rem;
+            color: #8c5b68;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .palette-bar {
+            height: 16px;
+            border-radius: 12px;
+            background: linear-gradient(to right, #f8bbd0, #f48fb1, #ad1457);
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .ativo-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 14px;
+            border-radius: 16px;
+            background-color: #fce4ec;
+            border: 1px solid #f8bbd0;
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #4a3036;
+        }
+
+        .recado-box {
+            background: linear-gradient(135deg, #f8bbd0 0%, #f48fb1 100%);
+            color: #381a21;
+            border-color: #f48fb1;
+        }
+
+        .recado-box p {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- BARRA LATERAL ESQUERDA -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <img src="logo.jpg" alt="Toque Felpudo Logo" class="logo-img">
+            </div>
+            <button class="aura-badge">AURA CUTECORE ✨</button>
+            <ul class="menu">
+                <li class="menu-item active">🏠 Início</li>
+                <li class="menu-item">🎮 Mini Game</li>
+                <li class="menu-item">🏅 Certificações</li>
+                <li class="menu-item">💬 Avaliações</li>
+                <li class="menu-item">📄 Guia Farmacêutico</li>
+                <li class="menu-item">❓ Dúvidas (FAQ)</li>
+                <li class="menu-item">🛍️ Reservar Amostra</li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>✨ <strong>Projeto Farmacêutico</strong><br>Feira de Cosmética 2026</p>
+            </div>
+        </aside>
+
+        <!-- CONTEÚDO CENTRAL -->
+        <main class="content">
+            <header class="header">
+                <div class="search-bar">
+                    🔍 Buscar ativos, composição ou dicas...
+                </div>
+                <div class="header-right">
+                    <div class="icon-btn">🔔</div>
+                    <div class="icon-btn">🛍️</div>
+                    <div class="team-badge">
+                        <strong>Equipe de Farmácia</strong>
+                        <small>@toquefelpudo.art 🐰</small>
+                    </div>
+                </div>
+            </header>
+
+            <!-- HERO BANNER -->
+            <section class="hero-banner">
+                <div class="hero-text">
+                    <p class="tagline">100% NATURAL & ARTESANAL</p>
+                    <h1>Renovação Celular Profunda 🐰✨</h1>
+                    <p>Remove células mortas, desobstrui os poros e estimula a produção natural de colágeno da pele.</p>
+                    <div class="hero-buttons">
+                        <a href="#reservar" class="btn-cutecore">Garantir Amostra 🛍️</a>
+                        <button class="btn-secondary">Saber Mais</button>
+                    </div>
+                </div>
+                <div class="hero-card-img">
+                    <img src="logo.jpg" alt="Toque Felpudo Mascote" class="hero-logo-img">
+                </div>
+            </section>
+
+            <!-- SELOS DE CERTIFICAÇÃO & QUALIDADE 🏅✨ -->
+            <section class="selos-section">
+                <div class="selo-card">
+                    <div class="selo-icon">🐰</div>
+                    <div class="selo-title">Cruelty-Free</div>
+                    <div class="selo-desc">100% Livre de Testes em Animais</div>
+                </div>
+                <div class="selo-card">
+                    <div class="selo-icon">🌱</div>
+                    <div class="selo-title">Eco-Friendly</div>
+                    <div class="selo-desc">Sacarose Natural Biodegradável</div>
+                </div>
+                <div class="selo-card">
+                    <div class="selo-icon">🛡️</div>
+                    <div class="selo-title">Sem Parabenos</div>
+                    <div class="selo-desc">Formulação Segura & Saudável</div>
+                </div>
+                <div class="selo-card">
+                    <div class="selo-icon">🎀</div>
+                    <div class="selo-title">Feito à Mão</div>
+                    <div class="selo-desc">Manipulação Artesanal Fofa</div>
+                </div>
+            </section>
+
+            <!-- MINI JOGO CATCHER CUTECORE 🍓🎮 -->
+            <section class="game-section">
+                <div class="game-header">
+                    <h2>🎮 Catcher Cutecore: Pegue os Ingredientes! 🐰</h2>
+                    <p>Mova a cesta do coelhinho para pegar morangos (🍓), óleos (💧) e açúcar (🍯). Fuja dos microplásticos (❌)!</p>
+                </div>
+                <div class="game-container" id="gameArea">
+                    <canvas id="gameCanvas" width="600" height="320"></canvas>
+                    <div class="game-overlay" id="gameOverlay">
+                        <h3 style="font-size: 1.4rem; color: #ad1457; margin-bottom: 8px;">Pronto para jogar? ✨</h3>
+                        <p style="font-size: 0.9rem; color: #69434d; margin-bottom: 16px; font-weight: 600;">Faça mais de 100 pontos em 30 segundos!</p>
+                        <button class="btn-cutecore" onclick="iniciarJogo()">Começar Jogo 🚀</button>
+                    </div>
+                </div>
+                <div class="game-score">
+                    <span>🏆 Pontuação: <strong id="scoreVal">0</strong></span>
+                    <span>⏳ Tempo: <strong id="timeVal">30s</strong></span>
+                </div>
+            </section>
+
+            <!-- CARDS DE DESTAQUE -->
+            <section class="cards-grid">
+                <div class="card-destaque">
+                    <div class="card-icon">🍓</div>
+                    <h3>Grânulos Naturais</h3>
+                    <p>Biodegradáveis e gentis com a pele e o planeta. Nada de microplásticos!</p>
+                    <button class="btn-mini">+ Adicionar Amostra</button>
+                </div>
+
+                <div class="card-destaque">
+                    <div class="card-icon">🎀</div>
+                    <h3>Estética Cutecore</h3>
+                    <p>Embalagem e sensorial pensados para transformar seu banho num momento único.</p>
+                    <button class="btn-mini">+ Adicionar Amostra</button>
+                </div>
+
+                <div class="card-destaque">
+                    <div class="card-icon">🧼</div>
+                    <h3>Ação Hidratante</h3>
+                    <p>Enquanto esfolia, os óleos vegetais deixam a pele aveludada sem ressecar.</p>
+                    <button class="btn-mini">+ Adicionar Amostra</button>
+                </div>
+            </section>
+
+            <!-- SEÇÃO DE COMENTÁRIOS / AVALIAÇÕES 💬💖 -->
+            <section class="reviews-section">
+                <div class="reviews-header">
+                    <h2>💬 O Que Estão Dizendo Sobre o Toque Felpudo! ✨</h2>
+                    <p>Veja o feedback de quem testou no nosso pré-lançamento:</p>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div>
+                            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"Foi ótimo! Deixou minha pele super macia e cheirosa no primeiro uso. O cheirinho de morango é surreal de bom!"</p>
+                        </div>
+                        <div class="review-user">
+                            <div class="review-avatar">🌸</div>
+                            <div>
+                                <div class="review-author">Beatriz S.</div>
+                                <div class="review-tag">Visitante da Feira</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div>
+                            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"Foi uma experiência incrível! Por ser natural, não irritou minha pele que é super sensível. Nota 10!"</p>
+                        </div>
+                        <div class="review-user">
+                            <div class="review-avatar">🐰</div>
+                            <div>
+                                <div class="review-author">Camila R.</div>
+                                <div class="review-tag">Estudante de Farmácia</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div>
+                            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="review-text">"Amei a textura dos grânulos! Esfolia na medida certa sem agredir, e a pele fica hidratada sem precisar de hidratante depois."</p>
+                        </div>
+                        <div class="review-user">
+                            <div class="review-avatar">🍓</div>
+                            <div>
+                                <div class="review-author">Livia M.</div>
+                                <div class="review-tag">Avaliadora de Cosméticos</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOLHETO INFORMATIVO & GUIA FARMACÊUTICO -->
+            <section class="folheto-section">
+                <div class="folheto-title">
+                    <h2>📄 Folheto Informativo & Guia Farmacêutico</h2>
+                    <span class="folheto-tag">Cosmética Natural • Formulada por Farmacêuticos</span>
+                </div>
+                <div class="guia-grid">
+                    <div class="guia-card">
+                        <h3>🧪 Composição & Ativos Principais</h3>
+                        <ul>
+                            <li><strong>Sacarose:</strong> Agente esfoliante natural e biodegradável.</li>
+                            <li><strong>Óleo de Amêndoas:</strong> Hidratação profunda e restauração labial.</li>
+                            <li><strong>Morango:</strong> Ação antioxidante e remineralizante.</li>
+                            <li><strong>Vitamina E:</strong> Proteção celular contra envelhecimento precoce.</li>
+                        </ul>
+                    </div>
+
+                    <div class="guia-card">
+                        <h3>✨ Modo de Uso & Aplicação Correta</h3>
+                        <ol>
+                            <li>Durante o banho, umedeça a pele com água morna.</li>
+                            <li>Aplique fazendo movimentos circulares e suaves.</li>
+                            <li>Enxágue abundantemente até remover os grânulos.</li>
+                            <li>Use de 1 a 2 vezes por semana.</li>
+                        </ol>
+                    </div>
+
+                    <div class="guia-card">
+                        <h3>💡 Dicas Farmacêuticas de Ouro</h3>
+                        <ul>
+                            <li><strong>Pós-Depilação:</strong> Aguarde 48h após depilar para usar.</li>
+                            <li><strong>Pré-Depilação:</strong> Use 24h antes para desobstruir os poros e evitar pelos encravados.</li>
+                            <li><strong>Maximização de Hidratação:</strong> Aplique seu creme corporal logo após o banho!</li>
+                        </ul>
+                    </div>
+
+                    <div class="guia-card">
+                        <h3>⚠️ Precauções & Conservação</h3>
+                        <ul>
+                            <li>Uso estritamente externo e corporal (não recomendado para o rosto).</li>
+                            <li>Não aplicar sobre pele irritada ou lesionada.</li>
+                            <li>Evite entrada de água no pote para manter a durabilidade.</li>
+                            <li>Conservar em local seco, fresco e ao abrigo do sol.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QUIZ DE PELE CUTECORE -->
+            <section class="quiz-section">
+                <div class="quiz-header">
+                    <h2>✨ Quiz de Pele Cutecore 🐰</h2>
+                    <p>Responda 6 perguntas e receba a indicação farmacêutica ideal para você!</p>
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" id="progressBar"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-step active" id="step1">
+                    <div class="quiz-question">1. Como sua pele costuma se sentir após o banho?</div>
+                    <div class="quiz-options">
+                        <button class="quiz-opt" onclick="responder(1, 'seca')">🌵 Repuxando ou ressecada</button>
+                        <button class="quiz-opt" onclick="responder(1, 'oleosa')">✨ Com brilho / oleosidade rápida</button>
+                        <button class="quiz-opt" onclick="responder(1, 'normal')">🌸 Macia e equilibrada</button>
+                    </div>
+                </div>
+
+                <div class="quiz-step" id="step2">
+                    <div class="quiz-question">2. Com que frequência você costuma esfoliar o corpo?</div>
+                    <div class="quiz-options">
+                        <button class="quiz-opt" onclick="responder(2, 'raro')">🙈 Raras vezes ou nunca</button>
+                        <button class="quiz-opt" onclick="responder(2, 'semanal')">🛁 1 a 2 vezes por semana</button>
+                        <button class="quiz-opt" onclick="responder(2, 'frequente')">✨ Sempre que me cuido!</button>
+                    </div>
+                </div>
+
+                <div class="quiz-step" id="step3">
+                    <div class="quiz-question">3. Sua pele costuma ficar vermelha ou sensível com facilidade?</div>
+                    <div class="quiz-options">
+                        <button class="quiz-opt" onclick="responder(3, 'sensivel')">🥺 Sim, bem sensível</button>
+                        <button class="quiz-opt" onclick="responder(3, 'asvezes')">👉 Às vezes, dependendo do produto</button>
+                        <button class="quiz-opt" onclick="responder(3, 'resistente')">💪 Não, é super resistente</button>
+                    </div>
+                </div>
+
+                <div class="quiz-step" id="step4">
+                    <div class="quiz-question">4. Você costuma ter problemas com pelos encravados após a depilação?</div>
+                    <div class="quiz-options">
+                        <button class="quiz-opt" onclick="responder(4, 'muito')">⚡ Sim, me incomoda muito!</button>
+                        <button class="quiz-opt" onclick="responder(4, 'pouco')">🤏 Apenas um ou outro de vez em quando</button>
+                        <button class="quiz-opt" onclick="responder(4, 'nao')">✨ Quase nunca tenho</button>
+                    </div>
+                </div>
+
+                <div class="quiz-step" id="step5">
+                    <div class="quiz-question">5. Com que frequência você usa hidratante corporal?</div>
+                    <div class="quiz-options">
+                        <button class="quiz-opt" onclick="responder(5, 'diario')">🧴 Todo santo dia!</button>
+                        <button class="quiz-opt" onclick="responder(5, 'asvezes')">🌸 Quando lembro / no fim de semana</button>
+                        <button class="quiz-opt" onclick="responder(5, 'nunca')">😅 Confesso que tenho preguiça</button>
+                    </div>
+                </div>
+
+                <div class="quiz-step" id="step6">
+                    <div class="quiz-question">6. Qual o seu maior objetivo ao usar o Toque Felpudo?</div>
+                    <div class="quiz-options">
+                        <button class="quiz-opt" onclick="responder(6, 'maciez')">✨ Deixar a pele super aveludada</button>
+                        <button class="quiz-opt" onclick="responder(6, 'renovacao')">🍓 Eliminar o aspecto áspero e pelos encravados</button>
+                        <button class="quiz-opt" onclick="responder(6, 'relaxar')">🎀 Ter um momento relaxante no banho</button>
+                    </div>
+                </div>
+
+                <div class="quiz-result" id="quizResult">
+                    <h3 id="resultTitle">Seu Diagnóstico Fofo 🍓</h3>
+                    <p id="resultDesc">Carregando sugestão ideal para você...</p>
+                    <a href="#reservar" class="btn-cutecore" onclick="aplicarResultado()">Garantir Minha Amostra Personalizada 🛍️</a>
+                </div>
+            </section>
+
+            <!-- FAQ ACCORDION -->
+            <section class="faq-section">
+                <div class="faq-title">
+                    <h2>❓ Perguntas Frequentes (FAQ) 🍓</h2>
+                    <p>Tire suas dúvidas sobre o uso e a formulação do esfoliante:</p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>1. Posso usar o esfoliante no rosto?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Não é recomendado! A pele do rosto é bem mais fina e delicada. O Toque Felpudo foi formulado com granulometria ideal para o <strong>uso corporal</strong>.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>2. Qual a validade do produto por ser natural?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Por conter a <strong>Vitamina E</strong> (antioxidante natural) e óleos vegetais de alta qualidade, o produto possui validade de <strong>6 meses</strong>.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>3. Posso usar todos os dias durante o banho?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        O ideal é aplicar de <strong>1 a 2 vezes por semana</strong> para manter a barreira de proteção natural da pele.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>4. O esfoliante polui a água do meio ambiente?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutamente não! Usamos <strong>sacarose (açúcar natural)</strong>, sendo 100% biodegradável e seguro para os oceanos 🌊✨.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>5. Ajuda a evitar pelos encravados após a depilação?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sim! A dica dos farmacêuticos é esfoliar <strong>24 horas antes</strong> da depilação para desobstruir os poros!
+                    </div>
+                </div>
+            </section>
+
+            <!-- FORMULÁRIO DE RESERVA -->
+            <section class="form-section" id="reservar">
+                <h2>Garantir Amostra no Nosso Estande! 🛍️✨</h2>
+                <p>Cadastre seu nome para reservar sua amostragem na quarta-feira.</p>
+                <form onsubmit="event.preventDefault(); alert('Reserva realizada com sucesso! Esperamos você no estande ✨');">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome:</label>
+                        <input type="text" id="nome" placeholder="Ex: Maria Clara" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pele">Seu Tipo de Pele:</label>
+                        <select id="pele" required>
+                            <option value="">Selecione..</option>
+                            <option value="seca">Seca / Sensível</option>
+                            <option value="normal">Normal</option>
+                            <option value="oleosa">Oleosa</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-cutecore btn-full">Reservar Minha Amostra 🎀</button>
+                </form>
+            </section>
+        </main>
+
+        <!-- BARRA LATERAL DIREITA -->
+        <aside class="sidebar right-sidebar">
+            
+            <!-- MINI PLAYER DE ÁUDIO RELAXANTE 🎵 -->
+            <div class="audio-player-box">
+                <h4>🎵 SPA Audio Player</h4>
+                <p>Sons relaxantes para o seu banho:</p>
+                <div class="audio-controls">
+                    <button class="audio-btn" onclick="tocarSom('agua', this)">💧 Água</button>
+                    <button class="audio-btn" onclick="tocarSom('lofi', this)">🎶 Lo-Fi</button>
+                    <button class="audio-btn" onclick="tocarSom('natureza', this)">🌿 Passarinhos</button>
+                </div>
+                <div class="audio-status" id="audioStatus">🔇 Som Desligado</div>
+            </div>
+
+            <div class="palette-box">
+                <h4>#PALETA CUTECORE</h4>
+                <div class="palette-bar"></div>
+            </div>
+
+            <div class="ativos-box">
+                <h4>Ativos Naturais</h4>
+                <div class="ativo-item"><span>🍓</span> EXTRATO DE MORANGO</div>
+                <div class="ativo-item"><span>🥜</span> ÓLEO DE AMÊNDOAS</div>
+                <div class="ativo-item"><span>🌿</span> ESSÊNCIA DE HORTELÃ</div>
+                <div class="ativo-item"><span>✨</span> VITAMINA E</div>
+            </div>
+
+            <div class="recado-box">
+                <h4>Recado do Estande 🌸</h4>
+                <p>Venha testar o sensorial do esfoliante Toque Felpudo ao vivo no nosso estande da feira! 🌸✨</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- SCRIPTS DO QUIZ, FAQ, GAME E PLAYER -->
+    <script>
+        // SCRIPT DO MINI PLAYER DE ÁUDIO (SINTETIZADOR WEB AUDIO API) 🎵
+        let audioCtx;
+        let activeOscillator;
+        let soundTypeActive = null;
+
+        function tocarSom(tipo, btnElement) {
+            const statusLabel = document.getElementById('audioStatus');
+            const buttons = document.querySelectorAll('.audio-btn');
+
+            if (soundTypeActive === tipo) {
+                pararSom();
+                statusLabel.innerText = "🔇 Som Desligado";
+                buttons.forEach(b => b.classList.remove('active'));
+                soundTypeActive = null;
+                return;
+            }
+
+            pararSom();
+            buttons.forEach(b => b.classList.remove('active'));
+            btnElement.classList.add('active');
+            soundTypeActive = tipo;
+
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+
+            if (tipo === 'agua') {
+                statusLabel.innerText = "💧 Tocando: Água da Cachoeira / Chuveiro";
+                gerarRuidoSuave(0.12);
+            } else if (tipo === 'lofi') {
+                statusLabel.innerText = "🎶 Tocando: Batida Lo-Fi Relaxante";
+                gerarTomRelaxante();
+            } else if (tipo === 'natureza') {
+                statusLabel.innerText = "🌿 Tocando: Passarinhos no SPA";
+                gerarPassarinhos();
+            }
+        }
+
+        function pararSom() {
+            if (activeOscillator) {
+                try { activeOscillator.stop(); } catch(e){}
+                activeOscillator = null;
+            }
+        }
+
+        function gerarRuidoSuave(vol) {
+            const bufferSize = audioCtx.sampleRate * 2;
+            const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+            const output = buffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) {
+                output[i] = Math.random() * 2 - 1;
+            }
+            const whiteNoise = audioCtx.createBufferSource();
+            whiteNoise.buffer = buffer;
+            whiteNoise.loop = true;
+
+            const filter = audioCtx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(400, audioCtx.currentTime);
+
+            const gain = audioCtx.createGain();
+            gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+
+            whiteNoise.connect(filter);
+            filter.connect(gain);
+            gain.connect(audioCtx.destination);
+            whiteNoise.start();
+            activeOscillator = whiteNoise;
+        }
+
+        function gerarTomRelaxante() {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(220, audioCtx.currentTime);
+            gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start();
+            activeOscillator = osc;
+        }
+
+        function gerarPassarinhos() {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(1200, audioCtx.currentTime);
+            gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
+            
+            setInterval(() => {
+                if(soundTypeActive === 'natureza' && osc) {
+                    osc.frequency.setValueAtTime(1200 + Math.random() * 800, audioCtx.currentTime);
+                }
+            }, 250);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start();
+            activeOscillator = osc;
+        }
+
+        // SCRIPT DO QUIZ
+        let respostasQuiz = {};
+        let tipoPeleFinal = 'normal';
+
+        function responder(etapa, resposta) {
+            respostasQuiz['p' + etapa] = resposta;
+            document.getElementById('progressBar').style.width = ((etapa / 6) * 100) + '%';
+            document.getElementById('step' + etapa).classList.remove('active');
+
+            if (etapa < 6) {
+                document.getElementById('step' + (etapa + 1)).classList.add('active');
+            } else {
+                gerarResultado();
+            }
+        }
+
+        function gerarResultado() {
+            const resultBox = document.getElementById('quizResult');
+            const title = document.getElementById('resultTitle');
+            const desc = document.getElementById('resultDesc');
+
+            const p1 = respostasQuiz['p1'];
+            const p3 = respostasQuiz['p3'];
+            const p4 = respostasQuiz['p4'];
+
+            if (p1 === 'seca' || p3 === 'sensivel') {
+                tipoPeleFinal = 'seca';
+                title.innerText = '🌸 Recomendação: Esfoliação Nutritiva Suave!';
+                desc.innerText = 'Para sua pele sensível/seca, o Toque Felpudo é perfeito pois utiliza sacarose natural rica em óleos hidratantes.';
+            } else if (p1 === 'oleosa' || p4 === 'muito') {
+                tipoPeleFinal = 'oleosa';
+                title.innerText = '🍓 Recomendação: Renovação Celular Ativa!';
+                desc.innerText = 'Excelente para prevenir pelos encravados e controlar a oleosidade! Use 24h antes da depilação.';
+            } else {
+                tipoPeleFinal = 'normal';
+                title.innerText = '✨ Recomendação: Manutenção do Viço & Maciez!';
+                desc.innerText = 'Sua pele tem ótimo equilíbrio! Usar 2x por semana vai potencializar o toque aveludado único.';
+            }
+
+            resultBox.style.display = 'block';
+        }
+
+        function aplicarResultado() {
+            const selectPele = document.getElementById('pele');
+            if (selectPele) selectPele.value = tipoPeleFinal;
+        }
+
+        // SCRIPT FAQ ACCORDION
+        function toggleFaq(element) {
+            element.parentElement.classList.toggle('active');
+        }
+
+        // SCRIPT DO JOGO CATCHER CUTECORE 🎮
+        const canvas = document.getElementById('gameCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        let gameActive = false;
+        let score = 0;
+        let timeLeft = 30;
+        let timerInterval;
+        let playerX = 270;
+        const playerWidth = 70;
+        const items = [];
+        const itemTypes = [
+            { icon: '🍓', pts: 10 },
+            { icon: '💧', pts: 15 },
+            { icon: '🍯', pts: 20 },
+            { icon: '❌', pts: -15 }
+        ];
+
+        canvas.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            playerX = e.clientX - rect.left - (playerWidth / 2);
+            if (playerX < 0) playerX = 0;
+            if (playerX > canvas.width - playerWidth) playerX = canvas.width - playerWidth;
+        });
+
+        canvas.addEventListener('touchmove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            playerX = e.touches[0].clientX - rect.left - (playerWidth / 2);
+            if (playerX < 0) playerX = 0;
+            if (playerX > canvas.width - playerWidth) playerX = canvas.width - playerWidth;
+        });
+
+        function iniciarJogo() {
+            document.getElementById('gameOverlay').style.display = 'none';
+            score = 0;
+            timeLeft = 30;
+            items.length = 0;
+            gameActive = true;
+            document.getElementById('scoreVal').innerText = score;
+            document.getElementById('timeVal').innerText = timeLeft + 's';
+
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                document.getElementById('timeVal').innerText = timeLeft + 's';
+                if (timeLeft <= 0) {
+                    finalizarJogo();
+                }
+            }, 1000);
+
+            requestAnimationFrame(gameLoop);
+        }
+
+        function spawnItem() {
+            if (Math.random() < 0.05) {
+                const type = itemTypes[Math.floor(Math.random() * itemTypes.length)];
+                items.push({
+                    x: Math.random() * (canvas.width - 30),
+                    y: -20,
+                    speed: 2 + Math.random() * 2.5,
+                    type: type
+                });
+            }
+        }
+
+        function gameLoop() {
+            if (!gameActive) return;
+
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            ctx.font = '36px sans-serif';
+            ctx.fillText('🧺🐰', playerX, canvas.height - 10);
+
+            spawnItem();
+
+            for (let i = items.length - 1; i >= 0; i--) {
+                const item = items[i];
+                item.y += item.speed;
+
+                ctx.font = '24px sans-serif';
+                ctx.fillText(item.type.icon, item.x, item.y);
+
+                if (item.y >= canvas.height - 40 && item.x >= playerX - 10 && item.x <= playerX + playerWidth) {
+                    score += item.type.pts;
+                    if (score < 0) score = 0;
+                    document.getElementById('scoreVal').innerText = score;
+                    items.splice(i, 1);
+                    continue;
+                }
+
+                if (item.y > canvas.height) {
+                    items.splice(i, 1);
+                }
+            }
+
+            requestAnimationFrame(gameLoop);
+        }
+
+        function finalizarJogo() {
+            gameActive = false;
+            clearInterval(timerInterval);
+            const overlay = document.getElementById('gameOverlay');
+            overlay.style.display = 'flex';
+            overlay.innerHTML = `
+                <h3 style="font-size: 1.5rem; color: #ad1457; margin-bottom: 8px;">Tempo Esgotado! ⏱️</h3>
+                <p style="font-size: 1.1rem; color: #381a21; font-weight: 700; margin-bottom: 12px;">Sua pontuação final: <span style="color: #ec407a;">${score} pontos</span> 🎉</p>
+                <p style="font-size: 0.88rem; color: #69434d; margin-bottom: 16px;">${score >= 100 ? 'Parabéns! Você é um Mestre Farmacêutico Cutecore! 🏆' : 'Muito bem! Que tal tentar bater seu recorde?'}</p>
+                <button class="btn-cutecore" onclick="iniciarJogo()">Jogar Novamente 🔄</button>
+            `;
+        }
+    </script>
+
+</body>
+</html>

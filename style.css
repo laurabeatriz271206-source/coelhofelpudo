@@ -1,0 +1,422 @@
+style.css
+/* ==========================================================================
+   RESET & BASE CUTECORE
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdf8f9;
+    color: #2b2b2b; /* Grafite escuro para perfeita leitura no projetor */
+}
+
+/* ==========================================================================
+   LAYOUT PRINCIPAL CENTRALIZADO
+   ========================================================================== */
+.main-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    gap: 20px;
+}
+
+/* ==========================================================================
+   SIDEBAR ESQUERDA & LOGOMARCA
+   ========================================================================== */
+.sidebar {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);
+}
+
+.logo-area {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.logo-img-main {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border-radius: 18px;
+}
+
+.badge-aura {
+    background: #ffb6c1;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.menu-navigation {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: #555;
+    padding: 10px 15px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.menu-item:hover, .menu-item.active {
+    background-color: #fff0f3;
+    color: #ff5c8a;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #777;
+    padding-top: 20px;
+}
+
+/* ==========================================================================
+   CONTEÚDO CENTRAL
+   ========================================================================== */
+.content-area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cabeçalho */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-bar input {
+    background: #ffffff;
+    border: 1px solid #ffe1e8;
+    padding: 8px 15px;
+    border-radius: 20px;
+    width: 280px;
+    outline: none;
+    font-size: 0.85rem;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.team-badge {
+    text-align: right;
+    font-size: 0.8rem;
+}
+
+.team-badge small {
+    display: block;
+    color: #888;
+}
+
+/* Banner Hero & Destaque da Logomarca */
+.hero-banner {
+    background: #ffd5d1;
+    border-radius: 25px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tag-sub {
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #666;
+}
+
+.hero-text h1 {
+    font-size: 1.8rem;
+    color: #1a1a1a;
+    margin: 8px 0;
+}
+
+.hero-text p {
+    color: #333333;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.hero-card-img {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-logo-img {
+    width: 160px;
+    height: auto;
+    border-radius: 18px;
+}
+
+/* Botões Cutecore */
+.btn-cutecore {
+    background-color: #ff5c8a;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 22px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0px 4px 10px rgba(255, 92, 138, 0.3);
+}
+
+.btn-cutecore:hover {
+    transform: translateY(-2px);
+    background-color: #ff4075;
+    box-shadow: 0px 6px 14px rgba(255, 92, 138, 0.4);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: none;
+    color: #4a4a4a;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+
+/* Cards de Destaque */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card-item {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(255, 182, 193, 0.3);
+}
+
+.card-icon {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.card-item h3 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.card-item p {
+    font-size: 0.82rem;
+    color: #333333;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.btn-mini {
+    background: #fff0f3;
+    border: none;
+    color: #ff5c8a;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Guia Farmacêutico */
+.guia-section {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.section-title h2 {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+.sub-badge {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.guia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.guia-card {
+    background: #fffafb;
+    border: 1px solid #ffe3e8;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.guia-card h3 {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.guia-card ul, .guia-card ol {
+    padding-left: 18px;
+    font-size: 0.85rem;
+    color: #2b2b2b;
+    line-height: 1.5;
+}
+
+/* Formulário */
+.form-section {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.form-section h2 {
+    font-size: 1.2rem;
+}
+
+.form-sub {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    margin-bottom: 12px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    outline: none;
+    font-size: 0.85rem;
+}
+
+.btn-block {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* ==========================================================================
+   SIDEBAR DIREITA
+   ========================================================================== */
+.right-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.palette-box, .ativos-box, .notice-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.palette-box h4, .ativos-box h4, .notice-card h4 {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.palette-bar {
+    height: 12px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #ffb6c1, #ff69b4, #ff1493);
+}
+
+.ativo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff5f7;
+    padding: 8px 12px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    font-size: 0.75rem;
+}
+
+.ativo-item small {
+    display: block;
+    color: #777;
+}
+
+.notice-card {
+    background: #ffe4e8;
+}
+
+.notice-card p {
+    font-size: 0.8rem;
+    color: #4a4a4a;
+    line-height: 1.4;
+}
+
+/* Pop-up Flutuante */
+.popup-cutecore {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: #ffffff;
+    border: 2px solid #ffd1dc;
+    border-radius: 15px;
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    z-index: 999;
+}
